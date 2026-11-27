@@ -579,7 +579,7 @@ export const siteConfig = {
       title: "Project brief",
       description: "Share what you're building, the budget range and when you need it.",
       projectTypes: ["Website", "Web app", "Mobile app", "AI feature", "Not sure yet"],
-      budgets: ["Under $500", "$500 to $2,000", "$2,000 to $5,000", "$5,000+", "Not sure yet"],
+      // budgets: ["Under 200k", "200k to 300", "300 to $5,000", "$5,000+", "Not sure yet"],
       timelines: ["As soon as possible", "Within a month", "1 to 3 months", "Flexible"],
     },
 
