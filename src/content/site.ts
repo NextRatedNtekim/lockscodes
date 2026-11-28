@@ -140,7 +140,7 @@ export const siteConfig = {
 
     featuredProjects: {
       title: "Selected projects",
-      description: "Scroll to move through screens from the apps I've built, starting with Theorem JUPEB.",
+      description: "Scroll to move through screens from the apps I've built: Theorem JUPEB and WithTaskr.",
       cta: { label: "View all projects", href: "/projects" },
       /**
        * Phone screens for the pinned scroll showcase. Drop any image into /public/phones
@@ -148,12 +148,12 @@ export const siteConfig = {
        */
       screens: [
         { src: "/phones/01-home-tab.webp", title: "Theorem JUPEB", subtitle: "Home", href: "https://theorm-landing-page.vercel.app/" },
+        { src: "/phones/withtaskr-tasks.webp", title: "WithTaskr", subtitle: "Today's tasks", href: "https://taskr-liard.vercel.app" },
         { src: "/phones/09-premium-upgrade.webp", title: "Theorem JUPEB", subtitle: "Premium upgrade", href: "https://theorm-landing-page.vercel.app/" },
         { src: "/phones/16-cbt-active-question.webp", title: "Theorem JUPEB", subtitle: "Computer-based test", href: "https://theorm-landing-page.vercel.app/" },
+        { src: "/phones/withtaskr-menu.webp", title: "WithTaskr", subtitle: "Menu and XP", href: "https://taskr-liard.vercel.app" },
         { src: "/phones/20-analytics-overview.webp", title: "Theorem JUPEB", subtitle: "Analytics", href: "https://theorm-landing-page.vercel.app/" },
         { src: "/phones/19-exam-simulation.webp", title: "Theorem JUPEB", subtitle: "Exam simulation", href: "https://theorm-landing-page.vercel.app/" },
-        { src: "/phones/17-cbt-results.webp", title: "Theorem JUPEB", subtitle: "Results", href: "https://theorm-landing-page.vercel.app/" },
-        { src: "/phones/02-library-overview.webp", title: "Theorem JUPEB", subtitle: "Library", href: "https://theorm-landing-page.vercel.app/" },
         { src: "/phones/14-community.webp", title: "Theorem JUPEB", subtitle: "Community", href: "https://theorm-landing-page.vercel.app/" },
       ],
     },
@@ -207,7 +207,7 @@ export const siteConfig = {
       description:
         "I'm a self-taught full-stack developer and AI engineer based in Nigeria. I started out studying civil engineering, and I taught myself to code because I wanted to build things people could actually use.",
       /** Portrait for the About page. Leave empty to show the placeholder, or set e.g. "/me.jpg" (4:5 works best). */
-      image: "",
+      image: "/founder.png",
       imageAlt: "Portrait of Samuel Ntekim",
     },
 
@@ -579,7 +579,7 @@ export const siteConfig = {
       title: "Project brief",
       description: "Share what you're building, the budget range and when you need it.",
       projectTypes: ["Website", "Web app", "Mobile app", "AI feature", "Not sure yet"],
-      // budgets: ["Under 200k", "200k to 300", "300 to $5,000", "$5,000+", "Not sure yet"],
+      budgets: ["Under $500", "$500 to $2,000", "$2,000 to $5,000", "$5,000+", "Not sure yet"],
       timelines: ["As soon as possible", "Within a month", "1 to 3 months", "Flexible"],
     },
 

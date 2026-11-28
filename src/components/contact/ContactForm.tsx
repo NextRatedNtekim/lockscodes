@@ -83,7 +83,7 @@ export function ContactForm() {
             ) : (
               <div className="grid gap-4 sm:grid-cols-3">
                 <label className="block"><span className="mb-1.5 block text-sm text-paper/50">Project type</span><select name="type" className={select}>{projectInquiry.projectTypes.map((o) => <option key={o} className="bg-ink">{o}</option>)}</select></label>
-                {/* <label className="block"><span className="mb-1.5 block text-sm text-paper/50">Budget</span><select name="budget" className={select}>{projectInquiry.budgets.map((o) => <option key={o} className="bg-ink">{o}</option>)}</select></label> */}
+                <label className="block"><span className="mb-1.5 block text-sm text-paper/50">Budget</span><select name="budget" className={select}>{projectInquiry.budgets.map((o) => <option key={o} className="bg-ink">{o}</option>)}</select></label>
                 <label className="block"><span className="mb-1.5 block text-sm text-paper/50">Timeline</span><select name="timeline" className={select}>{projectInquiry.timelines.map((o) => <option key={o} className="bg-ink">{o}</option>)}</select></label>
               </div>
             )}
